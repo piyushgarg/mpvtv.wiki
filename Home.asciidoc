@@ -1,0 +1,3 @@
+Welcome to the iptv wiki!
+
+intent://mpv.io/images/mpv-logo-128-0baae5aa.png#Intent;type=video/any;package=is.xyz.mpv;scheme=https;end;[ss]
